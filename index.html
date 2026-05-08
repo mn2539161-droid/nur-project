@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আল-হিদায়াহ | ইসলামিক পোর্টাল</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #064e3b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Navigation */
+        nav {
+            background: #065f46;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            background: #047857;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            border-bottom: 3px solid #064e3b;
+            display: inline-block;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+        }
+
+        /* Grid System */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border-top: 5px solid #059669;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #064e3b;
+        }
+
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav a { padding: 12px 15px; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>আল-হিদায়াহ ইসলামিক সেন্টার</h1>
+    <p>সঠিক জ্ঞানই মুক্তির পথ</p>
+</header>
+
+<nav id="navbar">
+    <a href="#masala">মাসলা-মাসায়েল</a>
+    <a href="#pillars">ইসলামের স্তম্ভ</a>
+    <a href="#hadith">হাদীস শরীফ</a>
+    <a href="#musafir">মুসাফির</a>
+    <a href="#contact">যোগাযোগ</a>
+</nav>
+
+<div class="hero">
+    <div>
+        <h2>কুরআন ও সুন্নাহর আলোকে জীবন গড়ি</h2>
+        <p>ইসলামের প্রতিটি হুকুম আহকাম জানুন প্রামাণ্য তথ্যের সাথে।</p>
+    </div>
+</div>
+
+<div class="container">
+    
+    <h2 class="section-title" id="pillars">ইসলামের মূল স্তম্ভ</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>নামাজ (Salat)</h3>
+            <p>নামাজের নিয়মাবলী, ওয়াক্ত এবং গুরুত্ব সম্পর্কে বিস্তারিত জানুন।</p>
+        </div>
+        <div class="card">
+            <h3>রোজা (Sawm)</h3>
+            <p>রমজানের ফযীলত, রোজার মাসায়েল এবং কাফফারা।</p>
+        </div>
+        <div class="card">
+            <h3>হজ (Hajj)</h3>
+            <p>হজের ফরজ, ওয়াজিব এবং হজের সঠিক নিয়ম।</p>
+        </div>
+        <div class="card">
+            <h3>জাকাত (Zakat)</h3>
+            <p>জাকাত কার ওপর ফরজ এবং নিসাব পরিমাণ সম্পদের হিসাব।</p>
+        </div>
+        <div class="card">
+            <h3>জিহাদ</h3>
+            <p>ইসলামে জিহাদের প্রকৃত সংজ্ঞা এবং এর প্রকারভেদ।</p>
+        </div>
+    </div>
+
+    <h2 class="section-title" id="hadith" style="margin-top: 40px;">সীয়াহ সিত্তাহ (প্রধান হাদীস গ্রন্থ)</h2>
+    <div class="grid">
+        <div class="card" style="border-top-color: #b91c1c;">
+            <h3>সহীহ বুখারী</h3>
+            <p>ইমাম বুখারী (র.) সংকলিত বিশুদ্ধতম হাদীস গ্রন্থ।</p>
+            <button onclick="showAlert('বুখারী')">হাদীস দেখুন</button>
+        </div>
+        <div class="card" style="border-top-color: #b91c1c;">
+            <h3>সহীহ মুসলিম</h3>
+            <p>সহীহ হাদীসের দ্বিতীয় প্রধান সংকলন।</p>
+        </div>
+        <div class="card" style="border-top-color: #b91c1c;">
+            <h3>সুনানে আবু দাউদ</h3>
+            <p>আহকামের হাদীস সংবলিত অন্যতম শ্রেষ্ঠ গ্রন্থ।</p>
+        </div>
+        <div class="card" style="border-top-color: #b91c1c;">
+            <h3>জামে তিরমিযী</h3>
+            <p>ইমাম তিরমিযী (র.) সংকলিত হাদীস গ্রন্থ।</p>
+        </div>
+    </div>
+
+    <h2 class="section-title" id="masala" style="margin-top: 40px;">গুরুত্বপূর্ণ মাসায়েল</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>মুসাফিরের নামাজ</h3>
+            <p>কসর নামাজ কখন এবং কিভাবে পড়তে হয় তার বিস্তারিত।</p>
+        </div>
+        <div class="card">
+            <h3>দৈনন্দিন মাসায়েল</h3>
+            <p>পবিত্রতা, ওযু এবং জীবনের সাধারণ সমস্যার সমাধান।</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; ২০২৬ আল-হিদায়াহ | সর্বস্বত্ব সংরক্ষিত</p>
+    <p>ডেভেলপড বাই: মোহাম্মদ নূর ইসলাম</p>
+</footer>
+
+<script>
+    // একটি সিম্পল এলার্ট ফাংশন
+    function showAlert(bookName) {
+        alert(bookName + " সেকশনটি বর্তমানে আপডেটের কাজ চলছে। শীঘ্রই হাদীসগুলো যুক্ত করা হবে ইনশাআল্লাহ।");
+    }
+
+    // স্মুথ স্ক্রলিং ইফেক্ট
+    document.querySelectorAll('nav a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const section = document.querySelector(this.getAttribute('href'));
+            section.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+</script>
+
+</body>
+</html>
+
+
+      
